@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beat the Drip</title>
+</head>
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: rgb(240, 211, 187);
+  padding: 0%;
+  margin: 0%;
+}
+.start {
+  border-radius: 200px;
+}
+header {
+  text-align: center;
+  background-color: rgb(75, 46, 24);
+  font-size: large;
+  color: white;
+  padding:20px;
+  margin: 0px;
+}
+h1 {
+  margin: 10px;
+}
+nav {
+  text-align: center;
+  background-color: rgb(214, 165, 95);
+  color: white;
+  padding: 0px;
+  margin: 0px;
+  font-weight: bold;
+}
+nav a {
+  color: #3e2c1c;
+  margin: 15px;
+  text-decoration:dashed;
+  font-size: 30px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+ .content {
+  padding: 15px;
+  text-align: center;
+  height: 12%;
+ }
+ .heading {
+  background-color:rgb(209, 165, 44);
+  margin-left: 400px;
+  margin-right: 400px;
+  border-radius: 400px;
+ }
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 100px;
+}
+.menu-item {
+    background-color: #eaac5abe;
+    border: 1px solid #d8c3a5; 
+    padding: 15px;
+    width: 200px;
+    border-radius: 10px;  
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);  
+}
+button {
+  background-color: rgb(56, 34, 4);
+  color: #d6bca5;
+  border-color: #3e2c1c;
+  padding: 15px;
+  cursor: pointer;
+}
+.footer {
+  background-color: #3e2c1c;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+</style>
+ <body>
+  <div class="start" id="start1"><header>
+    <h1>Coffee Shoffee☕</h1>
+   <p> Life’s too short for basic brews.</p>
+  </header>
+  </div>
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+    <a href="#socials">Socials</a>
+    <a href="#Location">Location</a>
+    <a href="#reviews">Reviews</a>
+  </nav>
+
+  <div class="content" id="menu">
+    <div class="heading" id="head"><h2>Our Drips</h2></div>
+    <div class="menu">
+      <div class="menu-item">
+      <h3>Expresso</h3>
+      <p>Rich & bold. Just what you need!</p>
+      <img src="https://www.electrolux.com.my/remote.jpg.ashx?urlb64=SHR0cHM6Ly9wcm9kdWN0aW5mb3JtYXRpb24uZWxlY3Ryb2x1eC5jb20vRUVQaWN0dXJlcy9NQy9QaWN0dXJlL2ludC1JTlQvVEgtRTVFQzEtNTBTVC1CZW5lZml0MS05MDB4NjAwLmpwZw&hmac=YUdoWB6NYAg&mode=crop&width=464" width="200" height="150">
+      <p><strong>Rs. 150</strong></p>
+      <p>
+        <button onclick="cartQuantity['expresso']++; updateCartDisplay('expresso');">Add to Cart</button>
+        <button onclick="cartQuantity['expresso']--; updateCartDisplay('expresso');"> - </button>
+      </p>
+      <p id="expresso-qty">Quantity = 0</p>
+      </div>
+      <div class="menu-item">
+        <h3>Latte</h3>
+        <p>Creamy and smooth with a hint of magic.</p>
+        <img src="https://img.freepik.com/premium-photo/cup-coffe-
+        latte-art-black-background_5207-532.jpg"  width="200" height="150">
+        <p><strong>Rs. 200</strong></p>
+       <p>
+        <button onclick="cartQuantity['latte']++; updateCartDisplay('latte');">Add to Cart</button>
+        <button onclick="cartQuantity['latte']--; updateCartDisplay('latte');"> - </button>
+      </p>
+      <p id="latte-qty">Quantity = 0</p>
+      </div>
+      <div class="menu-item">
+        <h3>Cappuccino</h3>
+        <p>Foamy, frothy, fantastic.</p>
+        <img src="https://img.freepik.com/premium-photo/latte-art-cappuccino-black-background-with-coffee-cup-saucer-spoon_958272-833.jpg" width="200" height="150">
+        <p><strong>Rs. 250</strong></p>
+        <p>
+        <button onclick="cartQuantity['cappuccino']++; updateCartDisplay('cappuccino');">Add to Cart</button>
+        <button onclick="cartQuantity['cappuccino']--; updateCartDisplay('cappuccino');"> - </button>
+        </p>
+      <p id="cappuccino-qty">Quantity = 0</p>
+      </div>
+      <div class="menu-item">
+        <h3>Hot Chocolate</h3>
+        <p>Because coffee isn't the only cozy hug.</p>
+        <img src="https://png.pngtree.com/background/20230613/original/pngtree-hot-latte-with-chocolate-and-whipped-cream-splashing-on-black-background-picture-image_3387120.jpg" width="200" height="150">
+        <p><strong>Rs. 300</strong></p>
+        <p>
+        <button onclick="cartQuantity['hot_chocolate']++; updateCartDisplay('hot_chocolate');"> Add to Cart </button>
+        <button onclick="cartQuantity['hot_chocolate']--; updateCartDisplay('hot_chocolate');"> - </button>
+        </button>
+        </p>
+      <p id="hot_chocolate-qty">Quantity = 0</p>
+      </div>
+      <div class="menu-item">
+        <h3>Caffè Macchiato</h3>
+        <p>Clouds of milk. Storms of caffeine.</p>
+        <img src="https://www.starbucks.com.hk/media/catalog/product/1/c/1cb9e666-d326-4c13-b1a1-562ea374a525_1_2.jpg" width="200" height="150">
+        <p><strong>Rs. 440</strong></p>
+        <p><button onclick="cartQuantity['caffe_macchiato']++; updateCartDisplay('caffe_macchiato');"> Add to Cart </button>
+        <button onclick="cartQuantity['caffe_macchiato']--; updateCartDisplay('caffe_macchiato');"> - </button></p>
+      <p id="caffe_macchiato-qty">Quantity = 0</p>
+      </div>
+      <div class="menu-item">
+        <h3>Americano</h3>
+        <p>Simplicity brewed to perfection</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_0m-naHAkfg2Xk8XdPFhqchOqj-ZM8JEsrw&s" width="200" height="150">
+        <p><strong>Rs. 350</strong></p>
+        <p><button onclick="cartQuantity['americano']++; updateCartDisplay('americano');"> Add to Cart </button>
+        <button onclick="cartQuantity['americano']--; updateCartDisplay('americano');"> - </button></p>
+      <p id="americano-qty">Quantity = 0</p>
+      </div>
+      <div class="menu-item">
+        <h3>Cortado</h3>
+        <p>Bold meets calm in perfect balance.</p>
+        <img src="https://images.squarespace-cdn.com/content/v1/6307badee949491d0663a144/1670260830111-WFY6BEH8MC6X3LSYQI4U/Cortado-PhotoRoom.png" width="200" height="150">
+        <p><strong>Rs. 400</strong></p>
+
+        <p><button onclick="cartQuantity['cortado']++; updateCartDisplay('cortado');"> Add to Cart </button>
+        <button onclick="cartQuantity['cortado']--; updateCartDisplay('cortado');"> - </button></p>
+      <p id="cortado-qty">Quantity = 0</p>
+      </div>
+      <div class="menu-item">
+        <h3>Affogato</h3>
+        <p>Dessert that wakes up your soul.</p>
+        <img src="https://img.freepik.com/premium-photo/affogato-coffee-with-ice-cream-cup_756748-28005.jpg" alt="Afoogato" height="150" width="200">
+        <p><strong>Rs. 450</strong></p>
+        <p><button onclick="cartQuantity['affogato']++; updateCartDisplay('affogato');">Add to Cart</button>
+        <button onclick="cartQuantity['affogato']--; updateCartDisplay('affogato');"> - </button></p>
+      <p id="affogato-qty">Quantity = 0</p>
+      </div>
+    </div>
+  </div>
+  <div class="content" id="contact">
+    <div class="heading" id="head"><h2>Contact Us:</h2></div>
+    <p>(Ring our Bell)</p>
+    <p>Email: coffeeshoffee@gmail.com</p>
+    <p>Phone: 03xx-xxxxxxx</p>
+  </div> 
+
+<div class="content" id="socials">
+    <div class="heading" id="head"><h2>Socials:</h2></div>
+    <p>Instagram: @coffeeshoffee </p>
+    <p>Twitter: @coffee_shoffee</p>
+    <p>Facebook: coffeeShoffee </p>
+
+  <div class="content" id="Location">
+  <div class="heading" id="head"><h2>Location:</h2></div>
+  <p>(Where?🤔 Here🤗👋) </p>
+<p>Street 6 DHA Karachi, Pakistan</p>
+<p>Open Daily: 9 AM - 10 PM</p>
+<p id="demo">YES, WE ARE Open😊</p>
+<p>Click the button below to know if we are open or closed!</p>
+<button onclick="document.getElementById('demo').innerHTML='Sorry! we are closed😥'">Check</button>
+</div>
+  </div>
+  <div class="content" id="reviews">
+    <div class="heading" id="head"><h2>Reviews:</h2></div>
+    <p>"Best coffee in town! The ambiance is perfect for a relaxing break." - Murtaza R.</p>
+    <p>"The latte art is amazing, and the staff are super friendly!" - John D.</p>
+    <p>"I can't start my day without a cup from Coffee Shoffee. Highly recommend!" - Emily R.</p>
+  <div class="footer">
+  <footer>
+    <p>© 2025 Coffee Shoffee Shop. Brewed with love.</p>
+  </footer>
+  </div>
+  <script>
+    let cartQuantity = {};
+    function updateCartDisplay(item) {
+      if (!cartQuantity[item] || cartQuantity[item] < 0) cartQuantity[item] = 0;
+      document.getElementById(item + "-qty").textContent= 
+      "Qauntity = " + cartQuantity[item];
+    }
+  </script>
+</body>
+</html>
